@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09_DatabaseProject", "09_DatabaseProject\09_DatabaseProject.csproj", "{29892374-0165-4268-A6B0-12BD771D2B91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "10_DatabaseCrud", "10_DatabaseCrud\10_DatabaseCrud.csproj", "{81971C0C-C706-47D4-8A39-E080625E93E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01_MainSubjects", "01_MainSubjects\01_MainSubjects.csproj", "{D0D61D83-7A75-43A6-9D51-D2C0B9E8F0B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02_Variables", "02_Variables\02_Variables.csproj", "{88C9561D-B23E-4D02-9CD9-49CE2A4FEB5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03_MakingDecision", "03_MakingDecision\03_MakingDecision.csproj", "{4BDC1DE4-A029-46F5-A8EF-6B3040308074}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04_Loops", "04_Loops\04_Loops.csproj", "{F0E1BB74-6E47-4614-A00F-C9262FA45564}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05_LoopsWithStars", "05_LoopsWithStars\05_LoopsWithStars.csproj", "{A9ED2130-64EC-4FB3-ABA8-1249507B1931}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29892374-0165-4268-A6B0-12BD771D2B91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29892374-0165-4268-A6B0-12BD771D2B91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29892374-0165-4268-A6B0-12BD771D2B91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29892374-0165-4268-A6B0-12BD771D2B91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81971C0C-C706-47D4-8A39-E080625E93E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81971C0C-C706-47D4-8A39-E080625E93E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81971C0C-C706-47D4-8A39-E080625E93E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81971C0C-C706-47D4-8A39-E080625E93E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0D61D83-7A75-43A6-9D51-D2C0B9E8F0B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0D61D83-7A75-43A6-9D51-D2C0B9E8F0B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0D61D83-7A75-43A6-9D51-D2C0B9E8F0B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0D61D83-7A75-43A6-9D51-D2C0B9E8F0B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88C9561D-B23E-4D02-9CD9-49CE2A4FEB5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88C9561D-B23E-4D02-9CD9-49CE2A4FEB5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88C9561D-B23E-4D02-9CD9-49CE2A4FEB5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88C9561D-B23E-4D02-9CD9-49CE2A4FEB5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4BDC1DE4-A029-46F5-A8EF-6B3040308074}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BDC1DE4-A029-46F5-A8EF-6B3040308074}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BDC1DE4-A029-46F5-A8EF-6B3040308074}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BDC1DE4-A029-46F5-A8EF-6B3040308074}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0E1BB74-6E47-4614-A00F-C9262FA45564}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0E1BB74-6E47-4614-A00F-C9262FA45564}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0E1BB74-6E47-4614-A00F-C9262FA45564}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0E1BB74-6E47-4614-A00F-C9262FA45564}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9ED2130-64EC-4FB3-ABA8-1249507B1931}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9ED2130-64EC-4FB3-ABA8-1249507B1931}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9ED2130-64EC-4FB3-ABA8-1249507B1931}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9ED2130-64EC-4FB3-ABA8-1249507B1931}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C8F1959-A169-4C6D-A416-F9EA84F0EA74}
+	EndGlobalSection
+EndGlobal
